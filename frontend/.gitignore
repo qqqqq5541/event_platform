@@ -22,3 +22,30 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+*.egg
+
+# Файлы с секретами
+.env
+.env.*
+!.env.example
+
+# Миграции (если не хотите их в репозитории)
+# migrations/
+
+# Логи Python
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
